@@ -11,7 +11,7 @@ import { useToast } from "@/hooks/use-toast";
 const donationOptions = [
   { amount: "₦7,500", text: "feeds one child for a full week." },
   { amount: "₦30,000", text: "feeds a school child for a whole month." },
-  { amount: null, text: "Support SLOTS (Sharing Love on the Street), our annual national outreach every February 14th." },
+  { amount: null, text: "Support our annual national street outreach campaign." },
   { amount: null, text: "Sponsor a specific part of the work: meals, supplies, or transportation." }
 ];
 
@@ -26,7 +26,7 @@ const donorTiers = [
 const events = [
   {
     icon: Heart,
-    title: "SLOTS: Sharing Love on the Street",
+    title: "Annual Street Outreach",
     date: "February 14th, annually",
     description: "Our annual national outreach provides food, care, and encouragement across communities in one day."
   },
