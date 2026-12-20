@@ -6,7 +6,7 @@
   NODE_VERSION = "22"
 
 [[redirects]]
-  from = "https://slotsng.netlify.app/*"
+  from = "https://feedtorise.netlify.app/*"
   to = "https://feedtorise.org/:splat"
   status = 301
   force = true

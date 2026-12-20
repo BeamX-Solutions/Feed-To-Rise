@@ -1,5 +1,5 @@
 # Send the old Netlify subdomain to the real domain, keeping the path.
-https://slotsng.netlify.app/*  https://feedtorise.org/:splat  301!
+https://feedtorise.netlify.app/*  https://feedtorise.org/:splat  301!
 
 # Single-page app fallback.
 /*  /index.html  200
