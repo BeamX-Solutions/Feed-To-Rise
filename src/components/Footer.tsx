@@ -4,7 +4,7 @@ import { XIcon } from "@/components/icons/XIcon";
 import { BrandMark } from "@/components/BrandMark";
 
 export const Footer = () => (
-  <footer data-surface="navy" className="border-t border-border bg-gradient-ground text-foreground">
+  <footer data-surface="navy" className="print:hidden border-t border-border bg-gradient-ground text-foreground">
     <div className="container mx-auto px-4 py-12 md:py-16">
       <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12 lg:grid-cols-4">
         <div className="space-y-4">

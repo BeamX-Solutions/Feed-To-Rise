@@ -238,6 +238,34 @@
     }
   }
 
+  /* Certificates print at their native A4-landscape size, edge to edge,
+     with the on-screen scaling and page chrome stripped away. */
+  @media print {
+    @page {
+      size: A4 landscape;
+      margin: 0;
+    }
+
+    /* Exact page size, a hair short so rounding never spills a second page. */
+    .certificate-canvas {
+      width: 297mm !important;
+      height: 209.5mm !important;
+      break-inside: avoid;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .certificate-frame {
+      height: auto !important;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    .certificate-scale {
+      transform: none !important;
+    }
+  }
+
   .animate-heart-pulse {
     animation: heartPulse 2s ease-in-out infinite;
   }
