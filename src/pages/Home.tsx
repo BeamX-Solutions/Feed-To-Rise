@@ -31,6 +31,28 @@ const pathway = [
   },
 ];
 
+// Figures checked October 2026; keep each paired with its source and refresh yearly.
+const needStats = [
+  {
+    figure: "34.7M",
+    label: "Nigerians projected to face food insecurity in the 2026 lean season",
+    source: "Cadre Harmonisé, via FAO",
+    href: "https://businessday.ng/news/article/over-34-million-nigerians-to-face-acute-food-insecurity-by-mid-2026-fao-report/",
+  },
+  {
+    figure: "18.3M",
+    label: "children out of school, the highest number of any country",
+    source: "UNICEF, via Leadership",
+    href: "https://leadership.ng/nigerias-out-of-school-children-hit-18-3m",
+  },
+  {
+    figure: "1.7M",
+    label: "graduates entering a job market that cannot absorb them, every year (estimate)",
+    source: "Allafrica, 2025",
+    href: "https://allafrica.com/stories/202509050114.html",
+  },
+];
+
 const fieldUpdates = [
   {
     title: "Food and care on the streets",
@@ -56,6 +78,41 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       <Hero />
+
+      {/* Why It Matters Section */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="mb-4">Why this matters</h2>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              Hunger, missed schooling, and a shortage of work feed into each other. Relief alone does not break that cycle.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {needStats.map((stat) => (
+              <Card key={stat.figure} className="h-full text-center">
+                <CardContent className="pt-8 space-y-3">
+                  <p className="text-5xl font-extrabold tracking-tight text-primary-ink">{stat.figure}</p>
+                  <p className="text-muted-foreground">{stat.label}</p>
+                  <a
+                    href={stat.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block text-xs text-muted-foreground underline-offset-2 hover:underline"
+                  >
+                    Source: {stat.source}
+                  </a>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <p className="text-center mt-10 text-lg font-semibold max-w-2xl mx-auto">
+            Nourish meets the urgent need, Equip builds the skills to move past it, and Rise is the proof that someone made it out.
+          </p>
+        </div>
+      </section>
 
       {/* Pathway Section */}
       <section className="py-16 md:py-24 bg-muted">
