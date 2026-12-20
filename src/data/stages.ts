@@ -45,7 +45,7 @@ export const stages: Stage[] = [
             icon: UtensilsCrossed,
             title: "Street & community feeding",
             description:
-              "Our original SLOTS model: sharing meals, clothing, blankets, and care directly on the streets. Now across seven states in a single day.",
+              "Where we started: sharing meals, clothing, blankets, and care directly on the streets. Now across seven states in a single day.",
           },
           {
             icon: School,

@@ -26,7 +26,7 @@ const team: TeamMember[] = [
     role: "Convener & Programs Manager",
     image: "/images/Mmesoma.jpeg",
     position: "object-top",
-    summary: "Leads delivery of the Feed to Rise Pathway, from field implementation and impact reporting to coordinating volunteers at events like SLOTS."
+    summary: "Leads delivery of the Feed to Rise Pathway, from field implementation and impact reporting to coordinating volunteers at events like our annual street outreach."
   },
   {
     name: "Dr. Unuakpotovo Oyefia-Emakpo",
